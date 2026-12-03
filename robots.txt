@@ -1,0 +1,9 @@
+# robots.txt for Rooh by Rohini (https://roohbyrohini.com)
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /assets/images/
+Allow: /assets/products/
+Allow: /assets/products/crops/
+
+Sitemap: https://roohbyrohini.com/sitemap.xml

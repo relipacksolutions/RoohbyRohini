@@ -1,0 +1,21 @@
+{
+  "name": "rooh-by-rohini",
+  "version": "1.0.0",
+  "description": "Rooh by Rohini - Handcrafted Luxury Ethnic Wear E-Commerce Boutique",
+  "main": "index.html",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "verify": "node scripts/verify-site.js",
+    "sitemap": "node scripts/generate-sitemap.js"
+  },
+  "keywords": [
+    "ethnic-wear",
+    "ecommerce",
+    "maheshwari-silk",
+    "chanderi",
+    "whatsapp-commerce",
+    "luxury-boutique"
+  ],
+  "author": "Rohini Bhatia",
+  "license": "ISC"
+}
